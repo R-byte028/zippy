@@ -6,13 +6,13 @@ export default function Footer() {
           FEEL THE <span className="text-volt">VOLTS</span>
         </h2>
         <p className="mx-auto mt-4 max-w-xl font-body text-muted">
-          $ZIPPY is coming to Robinhood. Get ready.
+          $ZIPPY is launching on Solana. Get ready.
         </p>
         <a
           href="#top"
           className="mt-8 inline-block animate-pulseVolt rounded-full bg-volt px-8 py-3 font-mono text-sm font-bold uppercase tracking-wider text-void transition-transform hover:scale-105"
         >
-          Get Notified
+          Join the Launch
         </a>
       </section>
 

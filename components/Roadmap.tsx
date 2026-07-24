@@ -6,8 +6,8 @@ const PHASES = [
   },
   {
     tag: "PHASE 2",
-    title: "ROBINHOOD LISTING",
-    body: "$ZIPPY goes live on Robinhood. Trending pushes, tracker listings, and a creator-led content wave.",
+    title: "SOLANA LAUNCH",
+    body: "$ZIPPY goes live on Solana. DEX launch, tracker listings, and a creator-led content wave.",
   },
   {
     tag: "PHASE 3",

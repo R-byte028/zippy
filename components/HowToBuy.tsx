@@ -3,23 +3,23 @@ import Image from "next/image";
 const STEPS = [
   {
     num: "01",
-    title: "OPEN ROBINHOOD",
-    body: "Already have the app? Good. If not, download it and verify your account.",
+    title: "SET UP A SOLANA WALLET",
+    body: "Use a trusted Solana wallet like Phantom or Solflare and keep your recovery phrase private.",
   },
   {
     num: "02",
-    title: "FUND YOUR ACCOUNT",
-    body: "Add cash via bank transfer, debit card, or use your existing balance.",
+    title: "ADD SOL",
+    body: "Send SOL to your wallet for swaps and network fees before the launch goes live.",
   },
   {
     num: "03",
-    title: "SEARCH $ZIPPY",
-    body: "Find it in the crypto tab once trading opens, and place your order.",
+    title: "SWAP FOR $ZIPPY",
+    body: "Use the official contract address from our X or Telegram and swap through a supported Solana DEX.",
   },
   {
     num: "04",
     title: "HOLD & ZAP",
-    body: "That's it. Welcome in. No wallet setup, no seed phrase to lose.",
+    body: "That's it. Welcome in. Stay sharp, verify links, and never trust fake early-access offers.",
   },
 ];
 
@@ -43,7 +43,7 @@ export default function HowToBuy() {
         </div>
         <Image
           src="/images/meme14.png"
-          alt="How to buy ZIPPY on Robinhood"
+          alt="How to buy ZIPPY on Solana"
           width={560}
           height={640}
           className="rounded-2xl"

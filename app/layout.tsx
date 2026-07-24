@@ -23,18 +23,18 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "$ZIPPY - Coming to Robinhood",
+  title: "$ZIPPY - Launching on Solana",
   description:
-    "$ZIPPY: the high-voltage memecoin landing on Robinhood. Fast moves, loud community.",
+    "$ZIPPY: the high-voltage memecoin launching on Solana. Fast moves, loud community.",
   openGraph: {
-    title: "$ZIPPY - Coming to Robinhood",
-    description: "$ZIPPY: the high-voltage memecoin landing on Robinhood.",
+    title: "$ZIPPY - Launching on Solana",
+    description: "$ZIPPY: the high-voltage memecoin launching on Solana.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "$ZIPPY - Coming to Robinhood",
-    description: "$ZIPPY: the high-voltage memecoin landing on Robinhood.",
+    title: "$ZIPPY - Launching on Solana",
+    description: "$ZIPPY: the high-voltage memecoin launching on Solana.",
   },
 };
 

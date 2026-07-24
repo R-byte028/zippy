@@ -4,16 +4,16 @@ import { useState } from "react";
 
 const FAQS = [
   {
-    q: "WHY ROBINHOOD?",
-    a: "Because most people who'd want in don't want to set up a wallet first. Robinhood removes that friction entirely.",
+    q: "WHY SOLANA?",
+    a: "Because Solana is fast, low-cost, and built for the kind of always-on meme energy $ZIPPY runs on.",
   },
   {
     q: "WHAT IS $ZIPPY?",
-    a: "A community-driven memecoin with fixed supply and no team allocation. No hidden utility roadmap — just fast, and honest about it.",
+    a: "A community-driven Solana memecoin with fixed supply and no team allocation. No hidden utility roadmap - just fast, and honest about it.",
   },
   {
     q: "WHERE CAN I BUY IT?",
-    a: "On Robinhood once the listing goes live. We'll post the exact date on X and Telegram — beware of anyone claiming early access.",
+    a: "On Solana once the launch goes live. We'll post the official contract address and launch details on X and Telegram - beware of anyone claiming early access.",
   },
   {
     q: "IS THERE A TEAM?",

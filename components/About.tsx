@@ -17,9 +17,8 @@ export default function About() {
           </h2>
           <p className="mt-6 font-body text-base leading-relaxed text-muted md:text-lg">
             Every cycle needs a coin that moves faster than the news can
-            cover it. ZIPPY showed up the moment Robinhood opened the door —
-            no bridges, no gas fees to figure out, just a ticker in an app
-            you already have.
+            cover it. ZIPPY showed up on Solana, where low fees and fast
+            settlement keep the whole thing moving at full charge.
           </p>
           <p className="mt-4 font-body text-base leading-relaxed text-muted md:text-lg">
             It&apos;s not trying to be the next serious asset. It&apos;s trying to be

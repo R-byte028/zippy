@@ -26,7 +26,7 @@ export default function Hero() {
 
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-8 text-center relative z-10">
         <span className="rounded-full border border-shock/50 bg-shock/10 px-4 py-1 font-mono text-xs uppercase tracking-widest text-shock">
-          Coming to Robinhood
+          Launching on Solana
         </span>
 
         <h1 className="font-display text-5xl leading-[0.95] text-ink sm:text-7xl md:text-8xl">
@@ -37,8 +37,8 @@ export default function Hero() {
         </h1>
 
         <p className="max-w-xl font-body text-base text-muted md:text-lg">
-          $ZIPPY is landing on Robinhood. No confusing wallets, no seed
-          phrases — buy it the same way you buy anything else on the app.
+          $ZIPPY is launching on the Solana network. Fast swaps, low fees,
+          and a community built for the speed of the chain.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-4">

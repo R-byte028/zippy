@@ -3,7 +3,7 @@ const STATS = [
   { value: "0 / 0", label: "Buy / Sell Tax" },
   { value: "100%", label: "Community Allocation" },
   { value: "0%", label: "Team Allocation" },
-  { value: "24/7", label: "Market Access via Robinhood" },
+  { value: "Solana", label: "Network" },
   { value: "Fixed", label: "Supply Cap" },
 ];
 

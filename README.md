@@ -61,6 +61,6 @@ Once `src` is set, the placeholder box is replaced by a real optimized
 - Copy is placeholder-quality — written to match tone, not final marketing
   copy. Swap it once you have approved messaging (especially anything
   implying financial claims — keep disclaimers if you touch the footer).
-- The "Robinhood" and tokenomics figures are illustrative placeholders, not
+- The "Solana" and tokenomics figures are illustrative placeholders, not
   real values — update `Tokenomics.tsx` and `Roadmap.tsx` with your actual
   numbers before launch.
